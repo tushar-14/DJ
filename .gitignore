@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+build/
+target/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.key
+
+# IDE and OS
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Logs and temporary files
+*.log
+.tmp/
+.cache/
+
+# Java
+.gradle/
+out/
+
+# Test and coverage
+coverage/
